@@ -1,26 +1,54 @@
 @import "tailwindcss";
+section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(255, 246, 235);
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.imagem, .formulario{
+  width: 50vw;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.formulario{
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+input{
+  padding: 20px;
+  width: 300px;
+  border-radius: 6px;
+}
+
+button{
+  width: 100%;
+  background-color: blue;
+  color: aliceblue;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 6px;
+}
+
+a{
+  color: rgb(43, 150, 226);
+  text-align: center;
+  margin-top: 20px;
+}
+
+.logoTexto{
+  padding: 30px;
+  margin: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
